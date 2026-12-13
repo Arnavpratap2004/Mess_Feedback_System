@@ -253,7 +253,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 📧 Contact
 
-For questions or feedback, reach out at: **your-email@example.com**
+For questions or feedback, reach out at: **Arnavpratap2003@gmail.com**
 
 ---
 
